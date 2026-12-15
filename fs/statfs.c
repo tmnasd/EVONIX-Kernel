@@ -9,9 +9,7 @@
 #include <linux/security.h>
 #include <linux/uaccess.h>
 #include <linux/compat.h>
-
 #include "internal.h"
-
 
 static int flags_by_mnt(int mnt_flags)
 {
@@ -71,7 +69,6 @@ static int statfs_by_dentry(struct dentry *dentry, struct kstatfs *buf)
 	return retval;
 }
 
-
 int vfs_get_fsid(struct dentry *dentry, __kernel_fsid_t *fsid)
 {
 	struct kstatfs st;
@@ -89,8 +86,6 @@ EXPORT_SYMBOL(vfs_get_fsid);
 int vfs_statfs(const struct path *path, struct kstatfs *buf)
 {
 	int error;
-
-
 
 	error = statfs_by_dentry(path->dentry, buf);
 	if (!error)

@@ -110,8 +110,6 @@
 
 struct selinux_state selinux_state;
 
-
-
 /* SECMARK reference count */
 static atomic_t selinux_secmark_refcount = ATOMIC_INIT(0);
 
@@ -6627,7 +6625,6 @@ abort_change:
 	abort_creds(new);
 	return error;
 }
-
 
 static int selinux_ismaclabel(const char *name)
 {

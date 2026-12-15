@@ -44,7 +44,6 @@
 #include "conditional.h"
 #include "ima.h"
 
-
 enum sel_inos {
 	SEL_ROOT_INO = 2,
 	SEL_LOAD,	/* load policy */
@@ -228,7 +227,6 @@ static int sel_open_handle_status(struct inode *inode, struct file *filp)
 
 	return 0;
 }
-
 
 static ssize_t sel_read_handle_status(struct file *filp, char __user *buf,
 				      size_t count, loff_t *ppos)
@@ -654,7 +652,6 @@ out:
 	return length;
 }
 
-
 static ssize_t sel_read_checkreqprot(struct file *filp, char __user *buf,
 				     size_t count, loff_t *ppos)
 {
@@ -891,7 +888,6 @@ out:
 	kfree(scon);
 	return length;
 }
-
 
 static ssize_t sel_write_create(struct file *file, char *buf, size_t size)
 {

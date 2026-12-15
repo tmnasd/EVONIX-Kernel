@@ -18,7 +18,6 @@
 #include "pnode.h"
 #include "internal.h"
 
-
 static __poll_t mounts_poll(struct file *file, poll_table *wait)
 {
 	struct seq_file *m = file->private_data;
@@ -239,7 +238,6 @@ static int show_vfsstat(struct seq_file *m, struct vfsmount *mnt)
 out:
 	return err;
 }
-
 
 static int mounts_open_common(struct inode *inode, struct file *file,
 			      int (*show)(struct seq_file *, struct vfsmount *))

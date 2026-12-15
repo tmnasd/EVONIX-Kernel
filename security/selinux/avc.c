@@ -48,7 +48,6 @@
 #undef CREATE_TRACE_POINTS
 #include <trace/hooks/avc.h>
 
-
 struct avc_entry {
 	u32			ssid;
 	u32			tsid;
@@ -725,6 +724,7 @@ static void avc_audit_post_callback(struct audit_buffer *ab, void *a)
 		audit_log_format(ab, " tsid=%d", sad->tsid);
 	else
 		audit_log_format(ab, " tcontext=%s", tcontext);
+
 	tclass = secclass_map[sad->tclass-1].name;
 	audit_log_format(ab, " tclass=%s", tclass);
 

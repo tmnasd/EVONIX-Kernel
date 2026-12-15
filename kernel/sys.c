@@ -675,7 +675,6 @@ long __sys_setresuid(uid_t ruid, uid_t euid, uid_t suid)
 	kuid_t kruid, keuid, ksuid;
 	bool ruid_new, euid_new, suid_new;
 
-
 	kruid = make_kuid(ns, ruid);
 	keuid = make_kuid(ns, euid);
 	ksuid = make_kuid(ns, suid);
@@ -2463,7 +2462,6 @@ static int prctl_get_auxv(void __user *addr, unsigned long len)
 SYSCALL_DEFINE5(prctl, int, option, unsigned long, arg2, unsigned long, arg3,
 		unsigned long, arg4, unsigned long, arg5)
 {
-
 	struct task_struct *me = current;
 	unsigned char comm[sizeof(me->comm)];
 	long error;

@@ -527,7 +527,6 @@ out:
 	kfree(scontext_name);
 }
 
-
 /*
  * security_boundary_permission - drops violated permissions
  * on boundary constraint.
@@ -715,7 +714,6 @@ static void context_struct_compute_av(struct policydb *policydb,
 	type_attribute_bounds_av(policydb, scontext, tcontext,
 				 tclass, avd);
 }
-
 
 static int security_validtrans_handle_fail(struct selinux_policy *policy,
 					struct sidtab_entry *oentry,

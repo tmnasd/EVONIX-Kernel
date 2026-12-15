@@ -391,7 +391,6 @@ static void input_event_dispose(struct input_dev *dev, int disposition,
 	}
 }
 
-
 void input_handle_event(struct input_dev *dev,
 			unsigned int type, unsigned int code, int value)
 {
